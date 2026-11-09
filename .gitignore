@@ -1,0 +1,13 @@
+models/
+.ipynb_checkpoints/
+__pycache__/
+
+outputs/
+.venv/
+
+# Private source data and extraction inputs
+archive/
+data/MDA/
+data/pdfs/
+data/manual_mda/
+extract_mda.ipynb
