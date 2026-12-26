@@ -1,3 +1,5 @@
+<div align="center">
+
 # Aspect-based Risk Disclosure Tone Analysis
 
 ![Python 3.10](https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white)
@@ -5,6 +7,8 @@
 ![Base model: DeBERTa-v3-large](https://img.shields.io/badge/base%20model-DeBERTa--v3--large-FFD21E)
 
 Classify the **tone** and **financial aspect** of risk-related sentences in the annual reports of Indonesian listed companies.
+
+</div>
 
 This repository contains the training data splits and notebooks for two approaches built on [DeBERTa-v3-large](https://huggingface.co/microsoft/deberta-v3-large): separate single-task classifiers, and one multi-task model with a shared encoder. A third notebook applies the single-task classifiers to full Management Discussion and Analysis (MD&A) documents and aggregates the predictions into document-level features. The accompanying paper studies whether those features help predict relative stock performance.
 
